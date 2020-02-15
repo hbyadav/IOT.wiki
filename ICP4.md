@@ -14,5 +14,5 @@ Hi and welcome! In this ICP, we are required to connect Arduino with MIT App inv
 https://youtu.be/zL1DqbNCbNw
 
 # Conclusion
-The major challenge for this ICP was getting multiple modules to collaborate with each other. This forced us to be very conscientious about when the sensors can read. This also posed a challenge with thingSpeak, and we ultimately decided to make one master get request to update our channel instead of several smaller requests. Lastly, we learned Weather stations really don't need to be that pricey.
+The major challenge for this ICP was getting multiple modules to collaborate with each other. This forced us to be very conscientious about when the sensors can read. we had issue make it working using Arduino Yun which made us to switch to UNO r3. we are able to connect and complete the ICP successfully after all the hassle.
 
