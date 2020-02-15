@@ -12,10 +12,7 @@ Hi and welcome! In this ICP, we are required to connect Arduino with MIT App inv
 ![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/Diagram1.png)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/IMG_5192.JPG)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/IMG_5193.JPG)
-
-
-
-
+![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/2020-02-14.jpg)
 # Video 
 https://youtu.be/zL1DqbNCbNw
 
