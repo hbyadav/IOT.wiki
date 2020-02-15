@@ -14,7 +14,7 @@ Hi and welcome! In this ICP, we are required to connect Arduino with MIT App inv
 ![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/IMG_5193.JPG)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/2020-02-14.jpg)
 # Video 
-https://youtu.be/zL1DqbNCbNw
+https://youtu.be/2V7zEz8ExXM
 
 # Conclusion
 The major challenge for this ICP was getting multiple modules to collaborate with each other. This forced us to be very conscientious about when the sensors can read. we had issue make it working using Arduino Yun which made us to switch to UNO r3. we are able to connect and complete the ICP successfully after all the hassle.
