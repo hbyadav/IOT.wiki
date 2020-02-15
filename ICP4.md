@@ -9,8 +9,9 @@ Hi and welcome! In this ICP, we are required to connect Arduino with MIT App inv
 # Images
 
 ![](https://github.com/aaz000966/CS5590-IOT/blob/master/ICP3/Documents/2020-02-07.jpg)
-![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/Diagram1.png)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/Diagram2.png)
+![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/Diagram1.png)
+
 
 # Video 
 https://youtu.be/zL1DqbNCbNw
