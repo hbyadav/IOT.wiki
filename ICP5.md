@@ -16,5 +16,5 @@ In this ICP, we used NodeRed to create flowChart and connect with weather API to
 https://youtu.be/c19S-q1FMmc
 
 # Conclusion
-The major challenge for this ICP was getting multiple modules to collaborate with each other. This forced us to be very conscientious about when the sensors can read. we had issue make it working using Arduino Yun which made us to switch to UNO r3. we are able to connect and complete the ICP successfully after all the hassle.
+The major challenge for this ICP was getting API modules to collaborate with each other. This forced us to be very conscientious about when the reading api and publishing meaningful messages to the social media.
 
