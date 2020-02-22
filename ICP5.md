@@ -10,10 +10,8 @@ In this ICP, we used NodeRed to create flowChart and connect with weather API to
 # Images
 
 ![](https://github.com/hbyadav/IOT/blob/master/ICP5/Documents/Tweeter_screen_shot.png)
-![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/Diagram1.png)
-![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/IMG_5192.JPG)
-![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/IMG_5193.JPG)
-![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/2020-02-14.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP5/Documents/flow_chart.png)
+![](https://github.com/hbyadav/IOT/blob/master/ICP5/Documents/gmail_screen_shot.png)
 # Video 
 https://youtu.be/c19S-q1FMmc
 
