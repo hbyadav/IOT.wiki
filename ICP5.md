@@ -1,11 +1,12 @@
 # Introduction
-Hi and welcome! In this ICP, we are required to connect Arduino with MIT App inventor and Bluetooth Module to communicate with a sensor(light Sensor). After sensing the input signal from the MIT app, we sent an alert notification depending on the conditional signal.
+Hi and welcome! 
+In this ICP, we used NodeRed to create flowChart and connect with weather API to publish the weather information on social media like tweeter, and or gmail account.
 
 # Objectives
-* Use the provided sensors and circuits and make sure they are functioning.
-* Combine Arduino, MIT App inventor, Bluetooth Module and light sensors all together. 
-* Turn On/Off the LED using MIT App inventor.
-* send an alert depending on the conditional input signal.
+* Use the NodeRed.
+* Crete flowChart.
+* Combine NodeRed and weather API to publish the live data to social media like tweeter and or gmail account. 
+
 # Images
 
 ![](https://github.com/hbyadav/IOT/blob/master/ICP4/Documents/Diagram2.png)
