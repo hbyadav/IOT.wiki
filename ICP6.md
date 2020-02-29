@@ -6,8 +6,6 @@ Build a flow on Node RED to convert temperature from Celsius to Fahrenheit. Buil
 
 # Methods and Workflow
 1. Write a function that converts Celsius temperature to Fahrenheit.   
-![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/ConverterFunction.png)
-1. Connect the temperature converter node to openweathermap for current temperatures. 
 ![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/Output.png) 
 1. Write a function to switch LED lights from green to yellow to red.
  ![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/Toggle%20output%20on%20input.png)
