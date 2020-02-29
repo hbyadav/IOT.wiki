@@ -19,9 +19,8 @@ Build a flow on Node RED to convert temperature from Celsius to Fahrenheit. Buil
 
 # Videos
 Celsius to Fahrenheit   
-## 
 Traffic signals   
-##
+https://youtu.be/GCKcJZuIm3g
 
 # Parameters
 We set the pin number and COM number on Arduino output node to control LED.
