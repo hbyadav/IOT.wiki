@@ -14,6 +14,10 @@ Build a flow on Node RED to convert temperature from Celsius to Fahrenheit. Buil
  ![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/Toggle%20output%20on%20input.png)
 1. Use a switch and the function node to control the Arduino. 
 ![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/FlowDiagram.png)
+![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image1.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image2.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image3.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image4.jpg)
 # Circuit Diagrams
 ![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/CircuitDiagram.png)
 
