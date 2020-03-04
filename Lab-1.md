@@ -21,11 +21,9 @@ IO.adafruit.com
 ThingSpeak.com
   
 # Workflow and Methods 
-The first step was to connect all the sensors with Arduino Yun REV2 and make sure all the functioning as expected.
+The first step was to connect all the sensors with Arduino Yun REV2 and make sure all sensors are functioning as expected.
 
-Once the module was working, we were able to upload data! We sent the data to ThingSpeak, and using some python, fetch the data from ThingSpeak and then send to adafruit. 
-
-## At the beginning, We connect each sensor to Arduino and visualize the data on Adafruit.    
+Once the module was working, we were able to upload data to ThingSpeak, and using some python script, fetch the data from ThingSpeak and then send to adafruit for visualization.
 
 ## 1 DHT Sensor
 ### Normal Temperature
