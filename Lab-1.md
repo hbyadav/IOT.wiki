@@ -59,9 +59,6 @@ Light, Temperature and Weather Sensor Video
 # Circuit Diagrams    
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/CircuitDiagram.png)
 
-# Evaluation and Discussion
-
-
 # Conclusion 
 With the help of this assignment, we are able to learn how to do followings:
 
