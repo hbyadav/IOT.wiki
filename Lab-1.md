@@ -27,37 +27,37 @@ Once the module was working, we were able to upload data to ThingSpeak, and usin
 
 ## 1 DHT Sensor
 ### Normal Temperature
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/NormalTemp.png) 
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/NormalTemp.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/NormalTemp.png) 
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/NormalTemp.jpg)
 
 ### High Temperature
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/HighTemp.png)
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/Higghtemp.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/HighTemp.png)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Higghtemp.jpg)
 
 ## 2 Light Sensor
 ### Regular Light
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/LightUncovered.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/LightUncovered.jpg)
 ### Light Sensor covered by hand
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/LightCovered.jpg)
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/Light.png)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/LightCovered.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Light.png)
 
 ## 3 UV Sensor
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/UVDashboard.png)
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/UVLCD.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/UVDashboard.png)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/UVLCD.jpg)
 
 ## 4 Dust Sensor
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/Dust.png)
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/DustLCD.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Dust.png)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/DustLCD.jpg)
 
 
 ## Weather Station
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/WeatherStation2.png)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/WeatherStation2.png)
 
 # Video
 Light, Temperature and Weather Sensor Video  
 
 # Circuit Diagrams    
-![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/CircuitDiagram.png)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/CircuitDiagram.png)
 
 # Evaluation and Discussion
 
