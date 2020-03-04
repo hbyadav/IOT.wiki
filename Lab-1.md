@@ -1,16 +1,17 @@
 # Introduction 
 
-This is the wiki for Lab 1 for team 2 IoT.
+This is the wiki for Lab 1 for IOT Team 3.
 
-Lab 1 goal is to send the Arduino data to the io.adafruit.com website. Will upload various sensor data to the website so it can be displayed nicely. It is also to display a warning message on the LCD whenever a sensor identifies dangerous data.
+Lab 1 goal is to send the Arduino data to the io.adafruit.com website. we Will upload various sensor data to the website so it can be displayed nicely. It is also to display a warning message on the LCD whenever a sensor identifies critical data.
 
 # Hardware Used
-Aduino Uno with board and usb connection to a laptop  
+Arduino Yun RAV2 with board and usb connection to a laptop  
 LCD Display  
-Esp8266-01 wifi module  
 Dust Sensor  
 Light Sensor  
-UV Sensor  
+UV Sensor 
+Barometer sensor
+Pulse Sensor 
 Temperature Sensor  
 
 # Software Used
@@ -20,18 +21,18 @@ IO.adafruit.com
 thingspeak.com
   
 # Workflow and Methods 
-The first step was to get the wifi module working. This was a challenge, as the module was not very stable. We tried different ways to fix the issue and finally it can work properly. 
+The first step was to connect all the sensors with Arduino Yun REV2 and make sure all the functioning as expected.
 
-Once the module was working, we were able to upload data! We sent the data to thingspeak, and using some python, fetch the data from thingspeak and then send to adafruit. 
+Once the module was working, we were able to upload data! We sent the data to ThingSpeak, and using some python, fetch the data from ThingSpeak and then send to adafruit. 
 
 ## At the beginning, We connect each sensor to Arduino and visualize the data on Adafruit.    
 
 ## 1 DHT Sensor
-### Normal Temprature
+### Normal Temperature
 ![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/NormalTemp.png) 
 ![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/NormalTemp.jpg)
 
-### High Temprature
+### High Temperature
 ![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/HighTemp.png)
 ![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/Higghtemp.jpg)
 
@@ -55,18 +56,12 @@ Once the module was working, we were able to upload data! We sent the data to th
 ![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/WeatherStation2.png)
 
 # Video
-Temperature Video  
-https://youtu.be/hFQ1O4iWkIw
-Light Video  
-https://youtu.be/pc7hAIbi03I  
-Weather Station  
-https://youtu.be/Kqu2jLuD5gQ
+Light, Temperature and Weather Sensor Video  
 
 # Circuit Diagrams    
 ![](https://github.com/sflcoder/IoT/blob/master/Lab-1/Documents/CircuitDiagram.png)
 
 # Evaluation and Discussion
-Most of the time spent was in trying to get our Wifi module to work properly and passing data form thingspeak to Adafruit. Due to time constraints, we were not able work much on the MIT part. Our focus was on getting sensor data successfully uploaded to Adafruit and visualize it.
+
 
 # Conclusion 
-Overall, the assignment was a success. Some parts were incomplete, but this was partially due to some issues outside of our control. When the Wifi module would randomly stop working, we would have to spend extra time just to get it to work again, costing us time we could have spent elsewhere.
