@@ -63,3 +63,16 @@ Light, Temperature and Weather Sensor Video
 
 
 # Conclusion 
+With the help of this assignment, we are able to learn how to do followings:
+
+1. Connect barometer sensor to Arduino.
+2. Connect dust sensor to Arduino.
+3. Connect light sensor to Arduino.
+4. Connect temperature sensor to Arduino.
+5. Connect UV sensor to Arduino.
+6. Connect heart beat sensor to Arduino.
+7. Display data collected from sensors on LCD.
+8. connect LED to indicate the sensor data(alert).
+9. Connect wifi module to Arduino.
+10. Upload data received from sensor to ThinkSpeak.
+11. Upload data received from sensor to io.adafruit.com for visualization purpose.
