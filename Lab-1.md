@@ -2,23 +2,23 @@
 
 This is the wiki for Lab 1 for IOT Team 3.
 
-Lab 1 goal is to send the Arduino data to the io.adafruit.com website. we Will upload various sensor data to the website so it can be displayed nicely. It is also to display a warning message on the LCD whenever a sensor identifies critical data.
+Lab 1 goal is to send the Arduino data to the io.adafruit.com website. we Will upload various sensor data to the website so it can be visualized beautifully. It is also to display a warning message on the LCD whenever a sensor identifies critical data.
 
 # Hardware Used
 Arduino Yun RAV2 with board and usb connection to a laptop  
 LCD Display  
 Dust Sensor  
 Light Sensor  
-UV Sensor 
+UV Sensor
 Barometer sensor
-Pulse Sensor 
+Pulse Sensor
 Temperature Sensor  
 
 # Software Used
 Arduino IO  
 Python  
 IO.adafruit.com  
-thingspeak.com
+ThingSpeak.com
   
 # Workflow and Methods 
 The first step was to connect all the sensors with Arduino Yun REV2 and make sure all the functioning as expected.
