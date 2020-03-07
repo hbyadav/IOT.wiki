@@ -13,7 +13,7 @@ Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-
 ![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-5.jpg)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-6.jpg)
 # Circuit Diagrams
-![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/CircuitDiagram.png)
+![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/screen_shot-7.png)
 
 # Videos
 Celsius to Fahrenheit   
