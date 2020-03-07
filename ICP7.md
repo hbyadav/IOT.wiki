@@ -23,7 +23,7 @@ Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-
 # Videos
 Celsius to Fahrenheit   
 Traffic signals   
-https://youtu.be/GCKcJZuIm3g
+https://youtu.be/3NhOdcgdxQo
 
 # Parameters
 We set the pin number and COM number on Arduino output node to control LED.
