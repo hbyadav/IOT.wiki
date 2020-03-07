@@ -1,8 +1,8 @@
 # Introduction
-We used Node RED to create a temperature converter, and Node Red and an Arduino to simulate a traffic light
+Configured raspberry pie and node-red so the text that is input to node-red should go to twitter as tweet through raspberry pie rather than node-red itself.
 
 # Objectives
-Build a flow on Node RED to convert temperature from Celsius to Fahrenheit. Build a flow on Node RED to control LED lights from an Arduino.
+Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-red so the text that is input to node-red should go to twitter as tweet through raspberry pie rather than node-red itself
 
 # Methods and Workflow
 1. Write a function to switch LED lights from green to yellow to red.
