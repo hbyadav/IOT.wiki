@@ -2,7 +2,7 @@
 Configured raspberry pie and node-red so the text that is input to node-red should go to twitter as tweet through raspberry pie rather than node-red itself.
 
 # Objectives
-Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-red so the text that is input to node-red should go to twitter as tweet through raspberry pie rather than node-red itself
+Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-red so the text that is input to node-red should go to twitter as tweet through raspberry pie rather than node-red itself.
 
 # Methods and Workflow
 1. Write a function to switch LED lights from green to yellow to red.
