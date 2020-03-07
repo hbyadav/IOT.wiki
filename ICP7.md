@@ -5,8 +5,7 @@ Configured raspberry pie and node-red so the text that is input to node-red shou
 Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-red so the text that is input to node-red should go to twitter as tweet through raspberry pie rather than node-red itself.
 
 # Methods and Workflow
-1. Use a switch and the function node to control the Arduino. 
-![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/FlowDiagram.png)
+
 ![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image1.jpg)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image2.jpg)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image3.jpg)
