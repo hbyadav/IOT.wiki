@@ -9,7 +9,7 @@ Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-
 ![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-2.png)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-8.png)
 
-#Circuit Output and Screen shots
+# Circuit Output and Screen shots
 ![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-1.jpg)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-3.jpg)
 ![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-4.jpg)
