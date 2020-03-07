@@ -6,10 +6,10 @@ Extend the flow to simulate Traffic Light by Configuring raspberry pie and node-
 
 # Methods and Workflow
 
-![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image1.jpg)
-![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image2.jpg)
-![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image3.jpg)
-![](https://github.com/hbyadav/IOT/blob/master/ICP6/Documents/image4.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-1.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-2.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-3.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/ICP7/Documents/screen_shot-4.jpg)
 # Circuit Diagrams
 ![](https://github.com/sflcoder/IoT/blob/master/ICP-7/Documents/CircuitDiagram.png)
 
