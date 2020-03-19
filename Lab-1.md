@@ -8,8 +8,7 @@ Lab 1 goal is to send the Arduino data to the io.adafruit.com website. we Will u
 Arduino Yun RAV2 with board and usb connection to a laptop  
 LCD Display  
 Dust Sensor  
-Light Sensor  
-UV Sensor
+Light Sensor
 Barometer sensor
 Pulse Sensor
 Temperature Sensor  
@@ -25,33 +24,36 @@ The first step was to connect all the sensors with Arduino Yun REV2 and make sur
 
 Once the module was working, we were able to upload data to ThingSpeak, and using some python script, fetch the data from ThingSpeak and then send to adafruit for visualization.
 
-## 1 DHT Sensor
-### Normal Temperature
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/NormalTemp.png) 
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/NormalTemp.jpg)
+## 1 Dust Sensor
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Dust.png)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/DustLCD.jpg)
 
-### High Temperature
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/HighTemp.png)
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Higghtemp.jpg)
+## 2 Temperature sensor
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Hightemp.jpg) 
 
-## 2 Light Sensor
+## 3 Light Sensor
 ### Regular Light
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/LightUncovered.jpg)
 ### Light Sensor covered by hand
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/LightCovered.jpg)
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Light.png)
 
-## 3 UV Sensor
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/UVDashboard.png)
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/UVLCD.jpg)
+## Temperature and Humidity Station
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/temp_humidity.png)
 
-## 4 Dust Sensor
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/Dust.png)
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/DustLCD.jpg)
+## Pressure and Light Sensor
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/pressure_light.png)
 
+## Concentration and Beat Sensor
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/concentration_beat.png)
 
-## Weather Station
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/WeatherStation2.png)
+##Circuit Diagram Images:
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_1.JPG
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_2.JPG)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_3.JPG)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_4.JPG)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_5.JPG)
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_6.JPG)
 
 # Video
 Light, Temperature and Weather Sensor Video  
@@ -59,6 +61,9 @@ https://youtu.be/LRNOWx4hgHE
 
 # Circuit Diagrams    
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/CircuitDiagram.png)
+
+# All Charts
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/all-chart.png)
 
 # Conclusion 
 With the help of this assignment, we are able to learn how to do followings:
