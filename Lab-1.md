@@ -48,7 +48,7 @@ Once the module was working, we were able to upload data to ThingSpeak, and usin
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/concentration_beat.png)
 
 ##Circuit Diagram Images:
-![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_1.JPG
+![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_1.JPG)
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_2.JPG)
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_3.JPG)
 ![](https://github.com/hbyadav/IOT/blob/master/Lab1/Documents/ckt_4.JPG)
