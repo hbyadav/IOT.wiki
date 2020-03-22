@@ -5,10 +5,10 @@ This ICP was introduction to machine learning applications using OpenCV and Pyth
 Our objective of ICP is to use OpenCV for object detection and classification on Raspberry Pi. Understanding the usage of trained models with Python is the main aim of the ICP.
 
 # Approaches/Methods:
-Our approach was to first install the OS on raspberry Pi and Configure it to use WiFi. Install Python 2.7 and OpenCV in it. Then write a script to detect and classify the object.
+Our approach was to first install the OS on raspberry Pi and Configure it to use WiFi. Install Python 3.8.2 and OpenCV in it. Then write a script to detect and classify the object.
 
 # Workflow:
-1. The first step was to install Python 2.7 and the Pip package manager for Python. For Pip, Download "get-pip.py" script and open command prompt from the folder where this file is placed.
+1. The first step was to install Python 3.8.2 and the Pip package manager for Python. For Pip, Download "get-pip.py" script and open command prompt from the folder where this file is placed.
 1. Run "python get-pip.py" command to install pip.
 1. Setting the environment variable and system variable for Python and Pip is very important for the commands to run from any location in the command prompt window. This step is only when you are performing from Windows' command prompt.
 1. Pip is already installed with Rasbian O.S. Enter the directory where python is installed in Raspberry Pi. Install the OpenCV with the command "pip install opencv-contrib-python".
@@ -41,7 +41,7 @@ The tools used are
 [ObjectDetection](https://youtu.be/r9jwWI8q2ws)
 
 # Evaluation and Discussion:
-Writing script from scratch was not feasible. Initially, we were facing issues with OpenCV as there were two versions of Python. Later, we uninstalled one and kept only 2.7 version of Python.
+Writing script from scratch was not feasible. Initially, we were facing issues with OpenCV as there were two versions of Python. Later, we uninstalled one and kept only 3.8.2 version of Python.
 
 # Conclusion:
 Through this ICP part 1, we learned how to install Rapbian, setup raspberry Pi and use OpenCV with Python on it for object detection and classification.
