@@ -27,7 +27,7 @@ Our approach was to first install the OS on raspberry Pi and Configure it to use
 1. Output 2  
 ![](https://github.com/hbyadav/IOT/blob/master/M2-ICP1/images/object2.png)
 
-1. Output 3 
+1. Output 3
 ![](https://github.com/hbyadav/IOT/blob/master/M2-ICP1/images/object3.png)
 
 # Parameters:
