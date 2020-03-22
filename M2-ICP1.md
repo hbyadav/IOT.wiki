@@ -38,7 +38,7 @@ The tools used are
 1. OpenCV
 1. Camera
 # Video:
-[ObjectDetection](https://www.youtube.com/watch?v=B-TtkWhoVNc&feature=youtu.be)
+[ObjectDetection](https://youtu.be/r9jwWI8q2ws)
 
 # Evaluation and Discussion:
 Writing script from scratch was not feasible. Initially, we were facing issues with OpenCV as there were two versions of Python. Later, we uninstalled one and kept only 2.7 version of Python.
