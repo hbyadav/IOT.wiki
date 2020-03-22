@@ -18,7 +18,7 @@ Our approach was to first install the OS on raspberry Pi and Configure it to use
 1. Pass the BLOB (Binary Large OBject which refers to a group of connected pixels in a binary image) through network to obtain predictions and detections.
 1. It will calculate the confidence level after detecting the shape. It will discard predictions with a low confidence level.
 1. Later, the x, y coordinates of the bounding box of the object are computed.
-1. Save the script with extension ".py". In the terminal window, enter the directory where the script is placed. Run the script by typing "python script_name.py"
+1. Save the script with extension ".py". In the terminal window, enter the directory where the script is placed. Run the script by typing "ObjectDetection.py"
 1. The script runs continuously and the camera is activated. The output window will display the object category and the rectangular box will detect the object.
 # Output:
 1. Output 1  
