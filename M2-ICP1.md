@@ -22,10 +22,13 @@ Our approach was to first install the OS on raspberry Pi and Configure it to use
 1. The script runs continuously and the camera is activated. The output window will display the object category and the rectangular box will detect the object.
 # Output:
 1. Output 1  
-![](https://github.com/sflcoder/IoT/blob/master/M2_ICP1/Documentation/output1.png)
+![](https://github.com/hbyadav/IOT/blob/master/M2-ICP1/images/object1.png)
 
 1. Output 2  
-![](https://github.com/sflcoder/IoT/blob/master/M2_ICP1/Documentation/output2.png)
+![](https://github.com/hbyadav/IOT/blob/master/M2-ICP1/images/object2.png)
+
+1. Output 3 
+![](https://github.com/hbyadav/IOT/blob/master/M2-ICP1/images/object3.png)
 
 # Parameters:
 The tools used are
