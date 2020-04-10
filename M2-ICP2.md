@@ -25,6 +25,7 @@ Our approach was to make our own model and train it but we were getting low accu
 1. Calculate loss
 # Output:
 ![](https://github.com/hbyadav/IOT/blob/master/M2-ICP2/images/image_1.png)
+![](https://github.com/hbyadav/IOT/blob/master/M2-ICP2/images/image2.png)
 
 
 # Parameters:
