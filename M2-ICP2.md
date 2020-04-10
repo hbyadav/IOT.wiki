@@ -28,10 +28,10 @@ Our approach was to make our own model and train it but we were getting low accu
 
 
 # Parameters:
-Maximum accuracy achieved = 87% Minimum accuracy achieved = 25%
+Maximum accuracy achieved = 99%
 
 # Video:
-[Audio_Classification](https://www.youtube.com/watch?v=ONeNDW4SS54)
+[Audio_Classification](https://youtu.be/gpFPGgYFXSc)
 
 # Evaluation and Discussion:
 Since, machine learning and deep learning was new area for us, most of the time was spent in learning the concepts and process to train the models. Once, that was achieved, we were struggling with the validation percentage when the classes were increased to 10. Hence, we used the "vgg19" and trained the model.
