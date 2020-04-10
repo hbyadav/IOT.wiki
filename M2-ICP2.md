@@ -24,7 +24,7 @@ Our approach was to make our own model and train it but we were getting low accu
 1. Send Model to GPU
 1. Calculate loss
 # Output:
-![](https://github.com/sflcoder/IoT/blob/master/M2_ICP2/Documents/Accuracy.jpg)
+![](https://github.com/hbyadav/IOT/blob/master/M2-ICP2/images/image_1.png)
 
 
 # Parameters:
