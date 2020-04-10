@@ -4,7 +4,7 @@ In this ICP we had to record different heartbeat sounds using digital stethoscop
 # Objectives:
 1. Audio classification by converting .wav file (sound) to .png file (image).
 1. Training audio model with Esc10 dataset. This is sub-set of Environmental Sound Classification dataset.
-1. Achieving accuracy more than 60% to classify the sound.
+1. Achieving accuracy more than 90% to classify the sound.
 # Approaches/Methods:
 Our approach was to make our own model and train it but we were getting low accuracy. Hence, we decided to use vgg19 model and train it.
 
