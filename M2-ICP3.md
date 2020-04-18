@@ -9,8 +9,6 @@ All I did was follow the extremely detailed instructions provided with the car k
 # Testing
 
 * Manual motion through the IR and app via bluetooth controllers
-* Object avoidance mode
-* Line tracking mode
 
 # The Final Product
 
