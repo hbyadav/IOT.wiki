@@ -6,8 +6,8 @@ In this ICP we connected Audrino and Raspberry Pi for Deep learning object detec
 1. Use Raspberry Pi and Audrino.
 
 # Screenshots:
-![](https://github.com/hbyadav/IOT/tree/master/M2-ICP6/screenshots.sc1.png)
-![](https://github.com/hbyadav/IOT/tree/master/M2-ICP6/screenshots.sc2.png)
+![](https://github.com/hbyadav/IOT/blob/master/M2-ICP6/screenshots/sc1.png)
+![](https://github.com/hbyadav/IOT/blob/master/M2-ICP6/screenshots/sc2.png)
 
 # Video:
 [object Detection by Raspberrry Pi](https://youtu.be/7dqXrU1fHe4)
