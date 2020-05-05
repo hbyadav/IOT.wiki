@@ -23,6 +23,8 @@ ThingSpeak.com
 The first step was to connect all the sensors with Arduino Yun REV2 and make sure all sensors are functioning as expected.
 
 Once the module was working, we were able to upload data to ThingSpeak, and using some python script, fetch the data from ThingSpeak and then send to adafruit for visualization. after this we used on/off switch to either transfer or off transmit the data.
+## on/off UI
+![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/UI_sc1.png) 
 
 ## 1 Dust Sensor
 ![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/Dust.png)
