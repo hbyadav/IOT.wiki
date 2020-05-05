@@ -5,6 +5,7 @@ In this ICP we connected Audrino and Raspberry Pi for Deep learning object detec
 1. create App for Object detection using deep learning.
 1. Use Raspberry Pi and Audrino.
 
+# Screenshots:
 
 # Video:
 [object Detection by Raspberrry Pi](https://youtu.be/7dqXrU1fHe4)
