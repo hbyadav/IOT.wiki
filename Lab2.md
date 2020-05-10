@@ -17,7 +17,6 @@ Temperature Sensor
 Arduino IO  
 Python  
 IO.adafruit.com  
-ThingSpeak.com
   
 # Workflow and Methods 
 The first step was to connect all the sensors with Arduino Yun REV2 and make sure all sensors are functioning as expected.
