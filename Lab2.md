@@ -26,29 +26,6 @@ Once the module was working, we were able to upload data to ThingSpeak, and usin
 ## on/off UI
 ![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/UI_sc1.png) 
 
-## 1 Dust Sensor
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/Dust.png)
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/DustLCD.jpg)
-
-## 2 Temperature sensor
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/Hightemp.jpg) 
-
-## 3 Light Sensor
-### Regular Light
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/LightUncovered.jpg)
-### Light Sensor covered by hand
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/LightCovered.jpg)
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/Light.png)
-
-## Temperature and Humidity Station
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/temp_humidity.png)
-
-## Pressure and Light Sensor
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/pressure_light.png)
-
-## Concentration and Beat Sensor
-![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/concentration_beat.png)
-
 ## Circuit Diagram Images:
 ![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/ckt_1.JPG)
 ![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/ckt_2.JPG)
